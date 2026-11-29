@@ -1,8 +1,43 @@
-# Hi 👋, I'm Sahithi
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner/fightA1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner/fightA1-light.svg">
+  <img src="assets/banner/fightA1-light.svg" width="100%" alt="Hi, I'm Sahithi. Software Engineer, Full-Stack, AI and Agentic AI. I build practical software with Python, React, FastAPI and AI agents. Currently: open to new roles. (Two stick figures fight across the text, knocking words out of the lines.)">
+</picture>
 
-**Software Engineer | Full-Stack Developer | AI & Agentic AI**
+<p>
+  <a href="https://www.linkedin.com/in/sahithi-kanjarla-569025289/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/sahithi-kanjarla">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:sahithikanjarla4082@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-I build practical software products across **full-stack development, AI/ML, and cloud technologies**. I enjoy turning ideas into working applications and exploring how AI can be integrated into useful real-world products.
+### Things I've built
+
+**Safewrite MCP** · [code](https://github.com/sahithi-kanjarla/Safewrite_mcp)  
+An MCP server that checks what an AI agent's database write will really do before it runs. Small changes go through, risky ones wait for approval, and the last change can be undone.
+- Blocked or held all 72 red-team attacks, where a plain keyword filter let 31 through
+- 196/196 write-then-undo round trips restored a byte-identical database
+- On PyPI: `pip install safewrite-mcp`
+
+**Tribunal** · [code](https://github.com/sahithi-kanjarla/AgentDebate_System) · [live](https://tribunal-a8kg.onrender.com)  
+Three AI models answer a question, critique each other without knowing who wrote what, and a judge rules.
+- 85% on held-out MMLU-Pro questions, ahead of every single model and a majority vote
+- Own async orchestrator in Python, no agent framework; every step can be replayed
+
+**Analyst Studio** · [code](https://github.com/sahithi-kanjarla/Analyst_Studio) · [live](https://analyst-studio.up.railway.app/)  
+Upload a dataset and say what you want to find out. Agents profile, clean and analyse it, check their own conclusions, and hand back a report and a Power BI starter pack.
+- The statistics are plain Python; the LLM only plans, critiques and writes, so every number comes from a tool
+- Anything the LLM suggests is checked against the real columns before it runs
+
+**DoodleDance** · [code](https://github.com/sahithi-kanjarla/DoodleDance) · [live](https://doodledance.onrender.com)  
+Draw a stick figure and it copies your moves through the webcam. Up to 12 friends can dance in the same room.
+- Auto-rigs your drawing into a skeleton and drives it with in-browser pose tracking
+- Hand-written WebSocket server that sends ten bone angles per update, never video
 
 ### Tech Stack
 
@@ -33,39 +68,12 @@ I build practical software products across **full-stack development, AI/ML, and 
 ### GitHub Activity
 
 <p>
-  <img src="./profile/stats.svg" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
-</p>
-
-### Contributions
-
-<p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/sahithi-kanjarla/sahithi-kanjarla/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/sahithi-kanjarla/sahithi-kanjarla/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub contribution snake"
-      src="https://raw.githubusercontent.com/sahithi-kanjarla/sahithi-kanjarla/output/github-contribution-grid-snake.svg"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+    <img src="./profile/stats.svg" alt="GitHub stats: total commits, pull requests and merged pull requests" />
   </picture>
-</p>
-
-### Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/sahithi-kanjarla-569025289/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/sahithi-kanjarla">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:sahithikanjarla4082@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+    <img src="./profile/top-langs.svg" alt="Most used languages" />
+  </picture>
 </p>
